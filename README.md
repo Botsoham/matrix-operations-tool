@@ -28,3 +28,5 @@ This tool allows users to perform **basic and advanced matrix operations** such 
 ---
 
 ## 📂 Project Structure
+
+<img width="463" height="784" alt="Image" src="https://github.com/user-attachments/assets/ec0e5671-0e31-4705-9550-968623c7a1db" />
